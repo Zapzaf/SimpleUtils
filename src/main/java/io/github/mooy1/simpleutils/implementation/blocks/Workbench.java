@@ -46,7 +46,7 @@ public final class Workbench extends MenuBlock implements Listener {
 
     private static final int[] INPUT_SLOTS = MachineLayout.CRAFTING_DEFAULT.inputSlots();
     private static final int OUTPUT_SLOT = 24;
-    private static final ItemStack NO_OUTPUT = new CustomItemStack(Material.BARRIER, " ");
+    private static final ItemStack NO_OUTPUT = CustomItemStack.create(Material.BARRIER, " ");
 
     private final NamespacedKey displayKey = SimpleUtils.createKey("display");
     private final BiFunction<ItemStack[], Player, ItemStack> craftItem;
@@ -178,12 +178,12 @@ public final class Workbench extends MenuBlock implements Listener {
             }
             else {
                 arr = new ItemStack[fullStacks + 1];
-                arr[fullStacks] = new CustomItemStack(output, partialStack);
+                arr[fullStacks] = CustomItemStack.create(output, partialStack);
             }
 
             // fill with full stacks
             while (fullStacks-- != 0) {
-                arr[fullStacks] = new CustomItemStack(output, output.getMaxStackSize());
+                arr[fullStacks] = CustomItemStack.create(output, output.getMaxStackSize());
             }
 
             // output and drop remaining

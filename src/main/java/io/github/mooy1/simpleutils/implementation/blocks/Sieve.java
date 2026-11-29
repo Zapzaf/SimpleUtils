@@ -39,15 +39,15 @@ public final class Sieve extends MultiBlockMachine {
         super(category, item, recipe, face);
 
         this.recipes.add(new ItemStack(Material.AIR), 25 * (100 - itemChance));
-        addRecipe(SlimefunItems.ALUMINUM_DUST, 2);
-        addRecipe(SlimefunItems.COPPER_DUST, 3);
-        addRecipe(SlimefunItems.IRON_DUST, 2);
-        addRecipe(SlimefunItems.LEAD_DUST, 1);
-        addRecipe(SlimefunItems.GOLD_DUST, 2);
-        addRecipe(SlimefunItems.ZINC_DUST, 2);
-        addRecipe(SlimefunItems.MAGNESIUM_DUST, 1);
-        addRecipe(SlimefunItems.SILVER_DUST, 1);
-        addRecipe(SlimefunItems.TIN_DUST, 1);
+        addRecipe(SlimefunItems.ALUMINUM_DUST.item(), 2);
+        addRecipe(SlimefunItems.COPPER_DUST.item(), 3);
+        addRecipe(SlimefunItems.IRON_DUST.item(), 2);
+        addRecipe(SlimefunItems.LEAD_DUST.item(), 1);
+        addRecipe(SlimefunItems.GOLD_DUST.item(), 2);
+        addRecipe(SlimefunItems.ZINC_DUST.item(), 2);
+        addRecipe(SlimefunItems.MAGNESIUM_DUST.item(), 1);
+        addRecipe(SlimefunItems.SILVER_DUST.item(), 1);
+        addRecipe(SlimefunItems.TIN_DUST.item(), 1);
         addRecipe(new ItemStack(Material.CLAY_BALL), 4);
         addRecipe(new ItemStack(Material.FLINT), 3);
         addRecipe(new ItemStack(Material.IRON_NUGGET), 3);
@@ -57,7 +57,7 @@ public final class Sieve extends MultiBlockMachine {
         float finalChance = chance * itemChance;
         this.recipes.add(item, finalChance);
         this.displayRecipes.add(new ItemStack(Material.GRAVEL));
-        this.displayRecipes.add(new CustomItemStack(item, itemMeta -> itemMeta.setLore(Arrays.asList("", "&6Chance: " + finalChance))));
+        this.displayRecipes.add(CustomItemStack.create(item, itemMeta -> itemMeta.setLore(Arrays.asList("", "&6Chance: " + finalChance))));
     }
 
     @Nonnull
