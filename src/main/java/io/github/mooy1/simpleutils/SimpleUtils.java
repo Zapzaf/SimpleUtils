@@ -6,8 +6,8 @@ import org.bukkit.plugin.PluginDescriptionFile;
 import org.bukkit.plugin.java.JavaPluginLoader;
 
 import io.github.mooy1.infinitylib.core.AbstractAddon;
-import io.github.mooy1.infinitylib.metrics.bukkit.Metrics;
-import io.github.mooy1.infinitylib.metrics.charts.SimplePie;
+import org.bstats.bukkit.Metrics;
+import org.bstats.charts.SimplePie;
 import io.github.mooy1.simpleutils.implementation.Items;
 
 public final class SimpleUtils extends AbstractAddon {

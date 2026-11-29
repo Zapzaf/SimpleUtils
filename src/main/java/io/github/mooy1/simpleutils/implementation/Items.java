@@ -51,7 +51,7 @@ public final class Items {
 
     public static void setup(@Nonnull SimpleUtils plugin) {
         ItemGroup category = new ItemGroup(SimpleUtils.createKey("main"),
-                new CustomItemStack(Material.COMPOSTER, "&6Simple Utils"), 0);
+                CustomItemStack.create(Material.COMPOSTER, "&6Simple Utils"), 0);
 
         new Workbench(category, WORKBENCH, RecipeType.ENHANCED_CRAFTING_TABLE,
                 Arrays.copyOf(new ItemStack[] {new ItemStack(Material.CRAFTING_TABLE)}, 9)
@@ -70,9 +70,9 @@ public final class Items {
         }).register(plugin);
 
         new Wrench(category, WRENCH, RecipeType.ENHANCED_CRAFTING_TABLE, new ItemStack[] {
-                SlimefunItems.ALUMINUM_INGOT, null, SlimefunItems.ALUMINUM_INGOT,
-                null, SlimefunItems.SILVER_INGOT, null,
-                null, SlimefunItems.ALUMINUM_INGOT, null
+                SlimefunItems.ALUMINUM_INGOT.item(), null, SlimefunItems.ALUMINUM_INGOT.item(),
+                null, SlimefunItems.SILVER_INGOT.item(), null,
+                null, SlimefunItems.ALUMINUM_INGOT.item(), null
         }).register(plugin);
     }
 
